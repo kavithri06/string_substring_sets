@@ -1,0 +1,2 @@
+text = "hello everyone, my name is kavithri reddy. i am currently pursuing a bachelor of design in process engineering, and i also have a strong academic background in biomedical engineering. i am passionate about learning new technologies and applying engineering concepts to solve real-world problems, especially in the medical and healthcare field."
+print(text.capitalize())

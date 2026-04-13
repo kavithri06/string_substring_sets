@@ -1,0 +1,2 @@
+text = "hello everyone, my name is kavithri reddy. i am currently pursuing a bachelor of design in process engineering, and i also have a strong academic background in biomedical engineering."
+print(text.replace("kavithri", "swetha"))
